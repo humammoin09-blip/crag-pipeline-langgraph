@@ -213,6 +213,7 @@ print("Answer:    \n", result["generation"])
 ```
 
 
+
 ### Example Outputs
 
 #### Scenario A: In-Domain Query (Resolved from Local Vector Store)
